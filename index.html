@@ -2,7 +2,7 @@
 <style>body{font:16px/1.7 system-ui;margin:8vh auto;max-width:410px;padding:22px;color:#302449;background:#f8f6ff}input:not([type=checkbox]),button{box-sizing:border-box;width:100%;padding:13px;border:1px solid #ddd;border-radius:10px;font:inherit;margin-bottom:16px}label{display:block}button{background:#56368b;color:white;margin-top:22px}</style>
 <h1>이 기기에서 알림 받기</h1>
 <p>아이폰은 Safari에서 공유 → 홈 화면에 추가 후 홈 화면 아이콘으로 열어 주세요.</p>
-<form id="pair" method="post"><label>관리자 등록 코드<input required name="code" autocomplete="off" placeholder="12자리 일회용 코드"></label>
+<form id="pair" method="post"><label>관리자 등록 코드 (10분 이내)<input required name="code" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="숫자 6자리"></label>
 <label>기기 이름<input required maxlength="30" name="name" placeholder="예) 교무실 PC"></label>
 <label><input name="kind" type="checkbox" value="대여 신청" checked> 대여 신청</label>
 <label><input name="kind" type="checkbox" value="고장 접수" checked> 고장 접수</label>
